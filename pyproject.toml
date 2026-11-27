@@ -3,7 +3,13 @@ name = "heart-sounds"
 version = "0.1.0"
 description = "Murmur screening from heart sound recordings (CirCor DigiScope)"
 requires-python = ">=3.11"
-dependencies = ["numpy", "scipy", "scikit-learn", "soundfile"]
+dependencies = [
+    "numpy",
+    "scipy",
+    "scikit-learn",
+    "soundfile",
+    "torch>=2.15.0",
+]
 
 [dependency-groups]
 dev = ["pytest", "matplotlib"]
