@@ -1,0 +1,9 @@
+fixed answers
+  murmur all Present  0.499
+  murmur all Unknown  0.114
+  murmur all Absent   0.387
+  outcome all Abnormal cost 14851
+  outcome all Normal   cost 24239
+gradient boosting, 5 seeds x 5 folds
+  murmur score 0.619 +- 0.007
+  outcome cost 11493 +- 165
