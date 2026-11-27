@@ -1,0 +1,20 @@
+loaded 3163 recordings in 10 s
+seed 0 fold 0: a=0.57 b=0.80, 137 s
+seed 0 fold 1: a=0.42 b=0.30, 267 s
+seed 0 fold 2: a=0.65 b=0.35, 396 s
+seed 0 fold 3: a=0.45 b=0.47, 524 s
+seed 0 fold 4: a=0.42 b=0.27, 652 s
+seed 0: murmur score 0.796
+seed 1 fold 0: a=0.35 b=0.37, 783 s
+seed 1 fold 1: a=0.53 b=0.22, 911 s
+seed 1 fold 2: a=0.25 b=0.20, 1039 s
+seed 1 fold 3: a=0.50 b=0.65, 1170 s
+seed 1 fold 4: a=0.32 b=0.62, 1299 s
+seed 1: murmur score 0.799
+seed 2 fold 0: a=0.42 b=0.17, 1430 s
+seed 2 fold 1: a=0.32 b=0.57, 1563 s
+seed 2 fold 2: a=0.70 b=0.37, 1698 s
+seed 2 fold 3: a=0.62 b=0.42, 1832 s
+seed 2 fold 4: a=0.55 b=0.30, 1967 s
+seed 2: murmur score 0.807
+murmur score 0.801 +- 0.005 over 3 seeds
